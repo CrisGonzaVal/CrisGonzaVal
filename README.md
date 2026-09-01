@@ -1,9 +1,23 @@
 ## 📚 Proyectos académicos
 
 🔸 **Tienda online (Django + SQLite/MySQL)**  
-Desarrollo backend de una tienda virtual utilizando Django. Implementa funcionalidades como registro de productos, gestión de usuarios, autenticación, carrito de compras y finalización de pedidos.  
+Desarrollo backend de una tienda virtual utilizando Django. Implementa funcionalidades como registro de productos, gestión de usuarios, autenticación, carrito de compras y finalización de pedido.  
 Incluye panel de administración para gestionar productos y usuarios.  
-> 💡 Proyecto académico orientado al aprendizaje del patrón MVC y CRUD completo con Django.
+> Proyecto académico orientado al aprendizaje del patrón MVC y CRUD completo con Django.  
+🔗 Repositorio: https://github.com/CrisGonzaVal/Webstore-Django
+
+---
 
 🔸 **Sistema de gestión de eventos (Ionic + Node.js)**  
-App móvil para registrar asistentes a eventos, visualizar detalles e información, y generar códigos QR para validación. Persistencia con LocalStorage y backend en Node.js.
+Aplicación móvil para registrar asistentes a eventos, visualizar información y gestionar validaciones mediante QR.  
+Se integra con backend en Node.js y manejo de persistencia local para flujos offline básicos.  
+> Proyecto académico enfocado en desarrollo híbrido móvil, consumo de servicios y lógica de validación de asistentes.  
+🔗 Repositorio: https://github.com/CrisGonzaVal/Event-IT_estudiante
+
+---
+
+🔸 **Prueba técnica backend (Java 8)**  
+Implementación de una prueba técnica en Java 8, resolviendo requerimientos funcionales con una estructura clara, mantenible y enfocada en buenas prácticas.  
+Incluye organización por responsabilidades, validaciones de entrada y manejo controlado de errores.  
+> Proyecto orientado a demostrar lógica de negocio, calidad de código y uso de fundamentos backend en Java.  
+🔗 Repositorio: https://github.com/CrisGonzaVal/PruebaTecnica
