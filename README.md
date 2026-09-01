@@ -15,6 +15,7 @@ Se integra con backend en Node.js y manejo de persistencia local para flujos off
 🔗 Repositorio: https://github.com/CrisGonzaVal/Event-IT_estudiante
 
 ---
+## 📚 Pruebas Tecnicas
 
 🔸 **Prueba técnica backend (Java 8)**  
 Implementación de una prueba técnica en Java 8, resolviendo requerimientos funcionales con una estructura clara, mantenible y enfocada en buenas prácticas.  
