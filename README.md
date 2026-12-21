@@ -2,6 +2,7 @@
 
 - **CompuStock ERP (Angular + FastAPI + PostgreSQL + Redis)**
 Proyecto final de Ingeniería Informática: sistema ERP SaaS multi-tenant para centralizar la gestión de insumos de ofimática en instituciones. Incluye gestión de inventario, solicitudes y compras.
+> Proyecto académico orientado al aprendizaje de desarrollo y despliegue de un SaaS multi-tenant.
 Repositorio: https://github.com/CrisGonzaVal/2026_2_MA_CAPSTONE_010V_GRUPO_02
 
 - **Tienda online (Django (Pathon) + SQLite/MySQL)**
