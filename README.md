@@ -5,7 +5,7 @@ Proyecto final de Ingeniería Informática: sistema ERP SaaS multi-tenant para c
 > Proyecto académico orientado al aprendizaje de desarrollo y despliegue de un SaaS multi-tenant.
 Repositorio: https://github.com/CrisGonzaVal/2026_2_MA_CAPSTONE_010V_GRUPO_02
 
-- **Tienda online (Django (Pathon) + SQLite/MySQL)**
+- **Tienda online (Django (Python) + SQLite/MySQL)**
 Desarrollo backend de una tienda virtual utilizando Django. Implementa funcionalidades como registro de productos, gestión de usuarios, autenticación, carrito de compras y finalización de pedido.
 Incluye panel de administración para gestionar productos y usuarios.
 > Proyecto académico orientado al aprendizaje del patrón MVC y CRUD completo con Django.
